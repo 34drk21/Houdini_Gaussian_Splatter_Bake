@@ -1,5 +1,5 @@
 # Houdini_Gaussian_Splatter_Bake
-
+https://drive.google.com/file/d/16tJ6b-bHm_27YozyHU61D5AJFlMcO_JP/view?usp=sharing
 HoudiniのPyroボリュームをLookdev済みの見た目でGaussian Splat用ポイントに変換し、UE5向けに出力するためのスタンドアロンPythonツールです。
 
 ## Documents
